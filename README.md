@@ -1,4 +1,9 @@
 # entrega-3
+## alunos
+FELISBERTO FREIRE
+VINICIUS DE OLIVEIRA
+JOSE RAMON
+
 objetivo : criar um programa para avaliar quais servicos de um ambiente de homologacao estao expostos
 
 # o que utilizamos
