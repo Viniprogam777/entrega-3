@@ -1,0 +1,15 @@
+RELATORIO DE VARREDURA
+========================================
+Data: 2026-12-01 16:05:29.137134
+Responsavel: Vinicius
+Autorizacao: Eu
+Objetivo: verificar portas do computador
+IP analisado: fe80::38b0:3da7:400e:7bb5%12
+Portas verificadas: 22,80,443
+
+EVIDENCIAS E RESULTADOS
+========================================
+Nenhuma porta aberta encontrada.
+
+========================================
+FIM DO RELATORIO
